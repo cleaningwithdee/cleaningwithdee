@@ -1,4 +1,4 @@
-# Hi, I'm Cleaning With Dee 👋
+# Hi, I'm CJ Cleaning Co founder, Cleaning With Dee 👋
 
 **Professional cleaner · Cleaning business owner · Fleetwood, Lancashire, UK**
 
